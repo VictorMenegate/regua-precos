@@ -1,0 +1,7 @@
+{ "telas": [
+  { "nome": "inicio", "rota": "/" },
+  { "nome": "regras", "rota": "/regras" },
+  { "nome": "impacto", "rota": "/regras/6?margem=30" },
+  { "nome": "catalogo", "rota": "/catalogo" },
+  { "nome": "historico", "rota": "/historico/3" }
+] }
